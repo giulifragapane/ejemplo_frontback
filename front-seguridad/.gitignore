@@ -1,0 +1,19 @@
+# Node
+node_modules/
+
+# PNPM
+.pnpm-store/
+
+# Variables de entorno
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
